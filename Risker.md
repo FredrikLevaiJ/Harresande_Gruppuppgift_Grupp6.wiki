@@ -1,0 +1,1 @@
+Risker med applikationen.
