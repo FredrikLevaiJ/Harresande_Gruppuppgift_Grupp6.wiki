@@ -41,10 +41,23 @@ metoden påverkade samarbetet, leveransförmågan eller kvaliteten]
 |AI i utvecklingen |FLJ FD |Hjälpt oss att skriva kod och med felhantering, man får se till att koden är korrekt dock! |
 |GitHub Actions|FLJ FD |Vi möttes med flera problem när vi skulle merga och det tog tid att felsöka och hantera. |
 
-### Förbättring från retro
+**Åtgärder** (en till tre):
+
+| Åtgärd | Ansvarig | Så ser vi om den hjälpte | Snabb uppföljning: när? | Issue |
+|---|---|---|---|---|
+| Uppdatera Scrum Tavlan innan varje dags avslut | Hela Teamet | Alla Issues har rättats ut | Daily Scrum |  |
+| Granska pull requests på en gång | Utvecklare | Ingenting ska vara kvar på Granska | Daily Scrum |  |
+| Byta utvecklare var 15:e minut under mobb programmering | Hela Teamet | Alla får chansen att programmera | Varje mobb pass |  |
+
+### Vad vi ändrade
+
+**Sprintmål för Sprint 2:** För sprint två handlar projektet om att lösa alla nuvarande problem och se till att sidan ser bra ut efter Britt-Maries önskemål.
 
 Vi upptäckte ett problem i systemet under sprinten, man kunde dubbelboka en tid vilket man inte skulle kunna göra enligt Britt-Maries önskemål.
 
-### Sprintmål för Sprint 2
+> **Ändrade risker:** Vi har inte ändrat några risker, då vi tyckte vår riskanalys såg bra ut efter våran uppföljning.
 
-För sprint två handlar projektet om att lösa alla nuvarande problem och se till att sidan ser bra ut efter Britt-Maries önskemål.
+## Viktiga beslut
+| Datum | Beslut | Varför |
+|---|---|---|
+| 2026-12-17 | Alla buggar i systemet måste vara hanterade | Inför slutdemon |
