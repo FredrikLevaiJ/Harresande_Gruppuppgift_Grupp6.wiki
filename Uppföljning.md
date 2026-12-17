@@ -20,10 +20,26 @@ Fredrik, Feroza & Britt-Marie var medverkande.
 
 > Issue #9 Kunna logga in som frisör är klart.
 
-Britt-Marie är nöjd med det skapade bokningssystemet hittills, hon vill dock att dubbelbokningar ska försvinna och att sidan ser lite trevligare ut!
+**Britt-Marie:** är nöjd med det skapade bokningssystemet hittills, hon vill dock att dubbelbokningar ska försvinna och att sidan ser lite trevligare ut!
 
-I backloggen har vi lagt till en ny issue att fixa så man inte kan dubbelboka så bokade behandlingar inte överlappar med samma frisör.
+**Ändringar i backloggen:** I backloggen har vi lagt till en ny issue att fixa så man inte kan dubbelboka så bokade behandlingar inte överlappar med samma frisör.
 Vi har också lag till ett issue att fixa styling för sidan.
+
+### Halvtidsretro: Lean Coffee
+
+**Metodvalet:** Scrum har fungerat bra, det har hjälpt oss att strukturera upp projektet och lätt kunna lägga till ändringar när det behövts.
+
+**Exempel till sidan Reflektion:** [något som hände i projektet och som visar hur
+metoden påverkade samarbetet, leveransförmågan eller kvaliteten]
+
+**Riskerna:** Se kolumnen Uppföljning på sidan Risker. Nya eller ändrade risker:
+
+| Ämne | Röster | Vad tar vi med oss? |
+|---|---|---|
+|Metodvalet (Scrum) | |Scrum har fungerat bra, även om vi är så få personer |
+|Riskerna | | |
+|AI i utvecklingen |FLJ FD |Hjälpt oss att skriva kod och med felhantering, man får se till att koden är korrekt dock! |
+|GitHub Actions|FLJ FD |Vi möttes med flera problem när vi skulle merga och det tog tid att felsöka och hantera. |
 
 ### Förbättring från retro
 
