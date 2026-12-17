@@ -1,7 +1,3 @@
-Avstämningen (datum, vilka som var med, vad ni ändrade, förbättringen från retron, ändrade risker,
-och sprintmålet för sprint 2 i Scrum), viktiga beslut och den avslutande retron
-
-
 ## Avstämning: Sprint 1 (2026-12-17)
 Fredrik, Feroza & Britt-Marie var medverkande.
 
