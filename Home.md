@@ -47,6 +47,6 @@ Vi arbetar agilt enligt **Scrum** i två korta sprintar och utvecklar gemensamt 
 
 ## 🚀 Snabblänkar
 
-* [📋 Vår Scrum-tavla (GitHub Projects)](https://github.com/FredrikLevaiJ/Harresande_Gruppuppgift_Grupp6/projects)
+* [📋 Vår Scrum-tavla (GitHub Projects)](https://github.com/users/FredrikLevaiJ/projects/6)
 * [📌 Alla Issues](https://github.com/FredrikLevaiJ/Harresande_Gruppuppgift_Grupp6/issues)
 * [🔀 Pull Requests](https://github.com/FredrikLevaiJ/Harresande_Gruppuppgift_Grupp6/pulls)
