@@ -11,7 +11,7 @@
 
 
 ### MVP
-> Kunden ska kunna registrera sig, och kunna boka en tid utan dubbelbokningar och att kunna lägga dom i en kalender som frisörerna sedan kan se under dagens bokningar.
+> Frisörerna ska kunna registrera kunder, boka tider utan dubbelbokningar och se dagens bokningar.
 
 
 ### Metod med motivering
