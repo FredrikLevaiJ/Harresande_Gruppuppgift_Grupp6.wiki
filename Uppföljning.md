@@ -57,7 +57,7 @@ Vi upptäckte ett problem i systemet under sprinten, man kunde dubbelboka en tid
 
 > **Ändrade risker:** Vi har inte ändrat några risker, då vi tyckte vår riskanalys såg bra ut efter våran uppföljning.
 
-## Viktiga beslut
+### Viktiga beslut
 | Datum | Beslut | Varför |
 |---|---|---|
 | 2026-12-17 | Alla buggar i systemet måste vara hanterade | Inför slutdemon |
