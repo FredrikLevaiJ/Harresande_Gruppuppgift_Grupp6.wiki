@@ -1,5 +1,3 @@
-Markdown
-
 # ✂️ Hårresande AB – Bokningssystem (Grupp 6)
 
 Välkommen till projektets Wiki! Här samlar vi all dokumentation för vårt bokningssystem åt den fiktiva frisersalongen **Hårresande AB**, byggt inom kursen *Utvecklingsmetoder*.
