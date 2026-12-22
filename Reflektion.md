@@ -20,7 +20,9 @@ Kvaliteten: Genom att gå igenom tillsammans under mobben så kunde vi lätt hit
 
 Britt-Marie var nöjd med kundregistrering, bokningar och kalendern, samt att man inte kan göra några dubbelbokningar.
 Hon var även nöjd med designen på bokningssidan.
+
 Det enda som Britt-Marie saknade var en form av kvittohantering, så man skulle ha kunnat skapa en sida där man kan se alla betalningar.
+
 Då det var ett kort projekt så är hon ändå nöjd även om vissa funktioner som att kunder ska själva kunna boka en tid inte fungerar.
 Efter projektet var klart så kunde Britt-Marie enkelt organisera salongens arbete i bokningssystemet.
 
