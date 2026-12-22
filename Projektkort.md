@@ -15,7 +15,7 @@
 
 
 ### Metod med motivering
-> Vi har valt att använda Scrum som metod eftersom det kräver mindre tid jämfört med exempelvis Vattenfall.
+> Vi har valt att använda Scrum som metod eftersom det kräver mindre tid jämfört med exempelvis Vattenfall/Kanban.
 Scrum är bra då det är regelbundna återkopplingar med ägaren.
 
 
