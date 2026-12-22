@@ -57,3 +57,29 @@ Därför skapade vi ett nytt issue för att blockera hela behandlingens tidsinte
 | Datum | Beslut | Varför |
 |---|---|---|
 | 2026-12-17 | Alla buggar i systemet måste vara hanterade | Inför slutdemon |
+
+## Avslutande retro
+
+**Datum:** 2026-12-22
+**Med:** Fredrik, Feroza
+### Åtgärderna från halvtidsretron
+
+- [Uppdatera Scrum-Tavlan innan varje dags avslut]: Den blev av ibland, och när vi gjorde det så hjälpte det oss att fortsätta med projektet nästa gång.
+
+- [Granska pull requests på en gång]: Det gjorde vi direkt då vi mobbprogrammerade.
+
+- [Byta utvecklare var 15:e minut under mobbprogrammering]: Alla fick programmera och utveckla sina kunskaper tillsammans med varandra, det fungerade bra!
+
+### Plus: vad fungerade bra?
+- Samarbete genom mobbprogrammmering inom teamet fungerade bra.
+- Scrum gav oss en bra struktur och gjorde det lätt när vi väl skulle börja programmera.
+- Britt-Maries återkoppling hjälpte oss inför sprint två.
+
+### Minus: vad kan bli bättre?
+- Vi påbörjade projektet lite senare än beräknat och vi tappade då en del tid.
+### Varför blev det så?
+- Det vart en miss kommunikation i gruppen i början, så det slutade med att vi började på onsdagen istället för på måndagen.
+### Hade en annan metod passat bättre?
+- Kanban skulle ha passat bra i slutet av utvecklingen då det mesta hade blivit klart, men annars så tyckte vi att Scrum passade bra för att starta projektet.
+### Till nästa projekt
+- Börja projektet i god tid och tänk på att kommunicera bättre i gruppen.
